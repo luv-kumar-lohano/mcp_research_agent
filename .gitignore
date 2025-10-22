@@ -34,6 +34,10 @@ agent_report_*.md
 report_*.md
 sandbox/
 
+# Keep selected sample reports under version control
+!agent_report_find-a-banoffee-pie-recipe_20251022_184042.md
+!agent_report_what-is-phylogony_20251022_185456.md
+
 # Node/Playwright caches
 node_modules/
 package-lock.json
